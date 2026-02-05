@@ -1,0 +1,104 @@
+{
+  "companies": [
+    {
+      "name": "Uber",
+      "careerPageUrl": "https://www.uber.com/us/en/careers/list/",
+      "searchPattern": "https://www.uber.com/us/en/careers/list/"
+    },
+    {
+      "name": "Google",
+      "careerPageUrl": "https://careers.google.com/jobs/",
+      "searchPattern": "site:careers.google.com"
+    },
+    {
+      "name": "Meta",
+      "careerPageUrl": "https://www.metacareers.com/",
+      "searchPattern": "site:metacareers.com"
+    },
+    {
+      "name": "Apple",
+      "careerPageUrl": "https://jobs.apple.com/",
+      "searchPattern": "site:jobs.apple.com"
+    },
+    {
+      "name": "Microsoft",
+      "careerPageUrl": "https://careers.microsoft.com/",
+      "searchPattern": "site:careers.microsoft.com"
+    },
+    {
+      "name": "Amazon",
+      "careerPageUrl": "https://www.amazon.jobs/",
+      "searchPattern": "site:amazon.jobs"
+    },
+    {
+      "name": "Netflix",
+      "careerPageUrl": "https://jobs.netflix.com/",
+      "searchPattern": "site:jobs.netflix.com"
+    },
+    {
+      "name": "Tesla",
+      "careerPageUrl": "https://www.tesla.com/careers",
+      "searchPattern": "site:tesla.com/careers"
+    },
+    {
+      "name": "Airbnb",
+      "careerPageUrl": "https://careers.airbnb.com/",
+      "searchPattern": "site:careers.airbnb.com"
+    },
+    {
+      "name": "LinkedIn",
+      "careerPageUrl": "https://www.linkedin.com/company/linkedin/jobs/",
+      "searchPattern": "site:linkedin.com/company/linkedin/jobs"
+    },
+    {
+      "name": "Twitter",
+      "careerPageUrl": "https://careers.twitter.com/",
+      "searchPattern": "site:careers.twitter.com"
+    },
+    {
+      "name": "Salesforce",
+      "careerPageUrl": "https://www.salesforce.com/careers/",
+      "searchPattern": "site:salesforce.com/careers"
+    },
+    {
+      "name": "Oracle",
+      "careerPageUrl": "https://www.oracle.com/careers/",
+      "searchPattern": "site:oracle.com/careers"
+    },
+    {
+      "name": "IBM",
+      "careerPageUrl": "https://www.ibm.com/careers/",
+      "searchPattern": "site:ibm.com/careers"
+    },
+    {
+      "name": "Adobe",
+      "careerPageUrl": "https://careers.adobe.com/",
+      "searchPattern": "site:careers.adobe.com"
+    },
+    {
+      "name": "Nvidia",
+      "careerPageUrl": "https://www.nvidia.com/en-us/about-nvidia/careers/",
+      "searchPattern": "site:nvidia.com/careers"
+    },
+    {
+      "name": "Intel",
+      "careerPageUrl": "https://www.intel.com/content/www/us/en/jobs/jobs-at-intel.html",
+      "searchPattern": "site:intel.com/jobs"
+    },
+    {
+      "name": "AMD",
+      "careerPageUrl": "https://www.amd.com/en/careers",
+      "searchPattern": "site:amd.com/careers"
+    },
+    {
+      "name": "Stripe",
+      "careerPageUrl": "https://stripe.com/jobs",
+      "searchPattern": "site:stripe.com/jobs"
+    },
+    {
+      "name": "Palantir",
+      "careerPageUrl": "https://www.palantir.com/careers/",
+      "searchPattern": "site:palantir.com/careers"
+    }
+  ]
+}
